@@ -1,0 +1,9 @@
+My Capstone project will use Python to analyse customer data for Avon. 
+I will group customers into Frequent, Occasional, Lapsed, and Non-Avon segments using techniques like Correspondence Analysis (CA) or Principal Component Analysis (PCA) 
+to see how these groups differ.
+
+Since the data format is the same for multiple countries, I am going to compare customer behavior across countries (e.g., UK vs Turkey) and create regional or global profiles. 
+I will then cluster countries with methods like K-Means or hierarchical clustering to spot markets that are high-potential, mature, or underdeveloped.
+
+In short: it’s about understanding customer types, comparing markets, and finding opportunities for growth.
+(Noelle Gall)
