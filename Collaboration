@@ -7,3 +7,15 @@ I will then cluster countries with methods like K-Means or hierarchical clusteri
 
 In short: it’s about understanding customer types, comparing markets, and finding opportunities for growth.
 (Noelle Gall)
+
+Using FIFA 23 player data, this project investigates the relationship between performance metrics, 
+age, and financial valuation to identify what drives player market value and to develop predictive
+models for scouting and investment decisions.
+
+The analysis covers:
+Descriptive analytics
+Inferential analysis
+Predictive modeling
+Business application.
+
+(PETER HANS APPIAH)
